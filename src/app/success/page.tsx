@@ -24,12 +24,12 @@ export default function SuccessPage() {
                 </div>
 
                 <h1 className="text-4xl font-black uppercase tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-mustang-white to-gray-400">
-                    Order Confirmed!
+                    Commande Confirmée !
                 </h1>
 
                 <p className="text-gray-400 text-lg">
-                    Thank you for supporting the Mini Mustangs. Your gear will be ready soon.
-                    A confirmation receipt has been sent by Stripe.
+                    Merci de soutenir les Mini Mustangs. Votre équipement sera bientôt prêt.
+                    Un reçu de confirmation a été envoyé par Stripe.
                 </p>
 
                 <div className="pt-8 flex justify-center">
@@ -37,7 +37,7 @@ export default function SuccessPage() {
                         href="/"
                         className="px-8 py-4 bg-mustang-yellow text-mustang-black font-black uppercase tracking-widest rounded-xl hover:bg-[#e6b800] transition-colors shadow-[0_0_20px_rgba(255,204,0,0.3)] hover:shadow-[0_0_30px_rgba(255,204,0,0.5)]"
                     >
-                        Return to Store
+                        Retourner à la boutique
                     </Link>
                 </div>
             </div>

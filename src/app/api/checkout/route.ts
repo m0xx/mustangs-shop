@@ -3,6 +3,7 @@ import Stripe from "stripe";
 
 // Initialize Stripe. We assert the key exists. 
 // In a real production app, handle missing keys gracefully.
+// @ts-ignore
 const stripe = new Stripe(process.env.STRIPE_SECRET_KEY as string, {
     apiVersion: "2024-06-20", // Use the latest API version or your account's default
 });
@@ -37,7 +38,7 @@ export async function POST(request: Request) {
             },
         });
 
-        return NextResponse.json({ sessionId: session.id });
+        return NextResponse.json({ url: session.url });
     } catch (err: any) {
         console.error("Error creating stripe session", err);
         return NextResponse.json(
